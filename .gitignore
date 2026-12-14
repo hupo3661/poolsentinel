@@ -1,0 +1,4 @@
+.env
+.sentinel/
+__pycache__/
+*.pyc

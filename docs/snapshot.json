@@ -1,0 +1,1367 @@
+{
+  "scan_id": "20261214T012352Z",
+  "generated_at": "2026-12-14T01:23:52.806589+00:00",
+  "attribution": "Data by CoinGecko API",
+  "note": "Scores and verdicts are PoolSentinel's own, computed from the fields shown. Not financial advice.",
+  "universe": {
+    "young_pools_megafilter": 20,
+    "new_pools_page1": 20,
+    "enriched": 16,
+    "errors": []
+  },
+  "filters": {
+    "max_age_hours": 24,
+    "min_reserve_usd": 5000,
+    "min_volume_h24_usd": 5000,
+    "network": "solana"
+  },
+  "api": {
+    "calls": 39,
+    "median_latency_s": 3.14,
+    "wall_time_s": 25.1
+  },
+  "verdicts": {
+    "PASS": 2,
+    "WATCH": 3,
+    "REJECT": 11
+  },
+  "assessments": [
+    {
+      "symbol": "XPAY",
+      "token": "GUT5vkNzvzrgpQRYjxEzTbHczhNwVAU3MQ3ZX7kpump",
+      "pool": "CRy5q5VjHXmpZKkNPwnDJ7W4mKnsr2Tmg81iGNGsEXzh",
+      "pool_name": "XPAY / SOL",
+      "dex": "pumpswap",
+      "created_at": "2026-12-13T13:17:21Z",
+      "score": 68.1,
+      "verdict": "PASS",
+      "hard_rejects": [],
+      "components": {
+        "authority_safety": {
+          "points": 15.0,
+          "max": 15,
+          "reason": "mint authority revoked; freeze authority revoked"
+        },
+        "holder_concentration": {
+          "points": 17.7,
+          "max": 25,
+          "reason": "top10 47.5%, top1 29.4%, developer 0.0%, 4660 holders"
+        },
+        "liquidity_depth": {
+          "points": 9.3,
+          "max": 15,
+          "reason": "reserve $73,773, FDV $127,268"
+        },
+        "organic_activity": {
+          "points": 15.0,
+          "max": 25,
+          "reason": "24h volume/reserve 39.5x; 151 unique wallets / 300 recent trades (ratio 0.50), top wallet 1% of trades"
+        },
+        "market_balance": {
+          "points": 8.7,
+          "max": 10,
+          "reason": "buys 46284 / sells 50435 (sell share 52%), buyers 622 / sellers 566, 24h price change 319%"
+        },
+        "trust_footprint": {
+          "points": 7.3,
+          "max": 10,
+          "reason": "GT score 62/100; public social/website present"
+        },
+        "symbol_collision": {
+          "points": -5,
+          "max": 0,
+          "reason": "same symbol as another mint in this scan (-5)"
+        }
+      },
+      "facts": {
+        "reserve_usd": 73772.89,
+        "volume_h24_usd": 2914755.08,
+        "fdv_usd": 127267.84,
+        "price_usd": 0.0001318503385,
+        "age_hours": 12.11,
+        "buys_h24": 46284,
+        "sells_h24": 50435,
+        "buyers_h24": 622,
+        "sellers_h24": 566,
+        "price_change_h1_pct": 13.59,
+        "price_change_h24_pct": 319.3,
+        "top1_holder_pct": 29.3647,
+        "top10_holder_pct": 47.5154,
+        "developer_holding_pct": 0.0,
+        "holder_count": 4660,
+        "gt_score": 61.8,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "wash": {
+          "trades": 300,
+          "unique_wallets": 151,
+          "unique_ratio": 0.503,
+          "top_wallet_share": 0.007,
+          "anomalous": 0,
+          "median_usd": 0.0
+        },
+        "twitter_handle": "xpayllc",
+        "websites": [],
+        "coingecko_coin_id": null,
+        "warnings": [
+          "2 different mints share symbol XPAY in this scan \u2014 check the mint, not the name"
+        ]
+      }
+    },
+    {
+      "symbol": "TENEO",
+      "token": "58aue9sqcWr5Lzma9SRq1nwgHf55fmNQK8qRpbGGpump",
+      "pool": "4Usg6p1VHPu9W9TF9X3xg7b2g2BF82ZkgSc1F4UbAKpw",
+      "pool_name": "TENEO / SOL",
+      "dex": "pumpswap",
+      "created_at": "2026-12-13T13:32:35Z",
+      "score": 65.9,
+      "verdict": "PASS",
+      "hard_rejects": [],
+      "components": {
+        "authority_safety": {
+          "points": 15.0,
+          "max": 15,
+          "reason": "mint authority revoked; freeze authority revoked"
+        },
+        "holder_concentration": {
+          "points": 16.2,
+          "max": 25,
+          "reason": "top10 51.2%, top1 32.4%, developer 0.0%, 4506 holders"
+        },
+        "liquidity_depth": {
+          "points": 9.2,
+          "max": 15,
+          "reason": "reserve $68,227, FDV $109,078"
+        },
+        "organic_activity": {
+          "points": 14.5,
+          "max": 25,
+          "reason": "24h volume/reserve 41.0x; 143 unique wallets / 300 recent trades (ratio 0.48), top wallet 8% of trades"
+        },
+        "market_balance": {
+          "points": 8.6,
+          "max": 10,
+          "reason": "buys 45765 / sells 50910 (sell share 53%), buyers 609 / sellers 566, 24h price change 260%"
+        },
+        "trust_footprint": {
+          "points": 7.5,
+          "max": 10,
+          "reason": "GT score 64/100; public social/website present"
+        },
+        "symbol_collision": {
+          "points": -5,
+          "max": 0,
+          "reason": "same symbol as another mint in this scan (-5)"
+        }
+      },
+      "facts": {
+        "reserve_usd": 68226.76,
+        "volume_h24_usd": 2794472.34,
+        "fdv_usd": 109077.94,
+        "price_usd": 0.0001130038313,
+        "age_hours": 11.85,
+        "buys_h24": 45765,
+        "sells_h24": 50910,
+        "buyers_h24": 609,
+        "sellers_h24": 566,
+        "price_change_h1_pct": 12.23,
+        "price_change_h24_pct": 259.85,
+        "top1_holder_pct": 32.4254,
+        "top10_holder_pct": 51.2206,
+        "developer_holding_pct": 0.0,
+        "holder_count": 4506,
+        "gt_score": 63.7,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "wash": {
+          "trades": 300,
+          "unique_wallets": 143,
+          "unique_ratio": 0.477,
+          "top_wallet_share": 0.083,
+          "anomalous": 0,
+          "median_usd": 38.05
+        },
+        "twitter_handle": "teneo_protocol",
+        "websites": [],
+        "coingecko_coin_id": null,
+        "warnings": [
+          "2 different mints share symbol TENEO in this scan \u2014 check the mint, not the name"
+        ]
+      }
+    },
+    {
+      "symbol": "TENEO",
+      "token": "8ZmmiHB7RCjaSqZaGLzv5xZTFpbvSQ4scyqatuqDzgBa",
+      "pool": "FBAUhhoYtXrHvq2RrDhky234JM8Js3m3tn4ajGaWkyNE",
+      "pool_name": "TENEO / SOL",
+      "dex": "pumpswap",
+      "created_at": "2026-12-13T11:49:37Z",
+      "score": 58.3,
+      "verdict": "WATCH",
+      "hard_rejects": [],
+      "components": {
+        "authority_safety": {
+          "points": 15.0,
+          "max": 15,
+          "reason": "mint authority revoked; freeze authority revoked"
+        },
+        "holder_concentration": {
+          "points": 20.7,
+          "max": 25,
+          "reason": "top10 40.3%, top1 9.5%, developer 0.2%, 3616 holders"
+        },
+        "liquidity_depth": {
+          "points": 8.5,
+          "max": 15,
+          "reason": "reserve $49,175, FDV $259,307"
+        },
+        "organic_activity": {
+          "points": 4.7,
+          "max": 25,
+          "reason": "24h volume/reserve 108.8x; 40 unique wallets / 300 recent trades (ratio 0.13), top wallet 25% of trades"
+        },
+        "market_balance": {
+          "points": 9.4,
+          "max": 10,
+          "reason": "buys 55494 / sells 51818 (sell share 48%), buyers 3664 / sellers 1206, 24h price change 97%"
+        },
+        "trust_footprint": {
+          "points": 5.0,
+          "max": 10,
+          "reason": "GT score 29/100; public social/website present"
+        },
+        "symbol_collision": {
+          "points": -5,
+          "max": 0,
+          "reason": "same symbol as another mint in this scan (-5)"
+        }
+      },
+      "facts": {
+        "reserve_usd": 49175.01,
+        "volume_h24_usd": 5350724.93,
+        "fdv_usd": 259306.73,
+        "price_usd": 2.593067269e-06,
+        "age_hours": 13.57,
+        "buys_h24": 55494,
+        "sells_h24": 51818,
+        "buyers_h24": 3664,
+        "sellers_h24": 1206,
+        "price_change_h1_pct": 1.53,
+        "price_change_h24_pct": 96.57,
+        "top1_holder_pct": 9.4501,
+        "top10_holder_pct": 40.2868,
+        "developer_holding_pct": 0.16,
+        "holder_count": 3616,
+        "gt_score": 28.8,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "wash": {
+          "trades": 300,
+          "unique_wallets": 40,
+          "unique_ratio": 0.133,
+          "top_wallet_share": 0.247,
+          "anomalous": 0,
+          "median_usd": 51.56
+        },
+        "twitter_handle": "teneo_protocol",
+        "websites": [],
+        "coingecko_coin_id": null,
+        "warnings": [
+          "2 different mints share symbol TENEO in this scan \u2014 check the mint, not the name"
+        ]
+      }
+    },
+    {
+      "symbol": "NBR",
+      "token": "LiYXUtboh9BaUPX5T3eCzDmhejT5pLUbb9iTLvHJsPH",
+      "pool": "56ZrhsLWUjug85gBpS8ZZoC6a2pDenNnGe82XE7vSBMP",
+      "pool_name": "NBR / SOL",
+      "dex": "pumpswap",
+      "created_at": "2026-12-14T00:13:22Z",
+      "score": 58.1,
+      "verdict": "WATCH",
+      "hard_rejects": [],
+      "components": {
+        "authority_safety": {
+          "points": 15.0,
+          "max": 15,
+          "reason": "mint authority revoked; freeze authority revoked"
+        },
+        "holder_concentration": {
+          "points": 25.0,
+          "max": 25,
+          "reason": "top10 4.4%, top1 2.2%, developer 0.0%, 15 holders"
+        },
+        "liquidity_depth": {
+          "points": 3.8,
+          "max": 15,
+          "reason": "reserve $5,715, FDV $133"
+        },
+        "organic_activity": {
+          "points": 3.6,
+          "max": 25,
+          "reason": "24h volume/reserve 679.2x; 24 unique wallets / 300 recent trades (ratio 0.08), top wallet 13% of trades"
+        },
+        "market_balance": {
+          "points": 8.9,
+          "max": 10,
+          "reason": "buys 7040 / sells 4501 (sell share 39%), buyers 2007 / sellers 23, 24h price change -100%"
+        },
+        "trust_footprint": {
+          "points": 6.8,
+          "max": 10,
+          "reason": "GT score 55/100; public social/website present"
+        },
+        "symbol_collision": {
+          "points": -5,
+          "max": 0,
+          "reason": "same symbol as another mint in this scan (-5)"
+        }
+      },
+      "facts": {
+        "reserve_usd": 5715.38,
+        "volume_h24_usd": 3881652.9,
+        "fdv_usd": 132.55,
+        "price_usd": 1.325535991e-07,
+        "age_hours": 1.17,
+        "buys_h24": 7040,
+        "sells_h24": 4501,
+        "buyers_h24": 2007,
+        "sellers_h24": 23,
+        "price_change_h1_pct": -99.69,
+        "price_change_h24_pct": -99.62,
+        "top1_holder_pct": 2.1757,
+        "top10_holder_pct": 4.3527,
+        "developer_holding_pct": 0.0,
+        "holder_count": 15,
+        "gt_score": 54.5,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "wash": {
+          "trades": 300,
+          "unique_wallets": 24,
+          "unique_ratio": 0.08,
+          "top_wallet_share": 0.133,
+          "anomalous": 0,
+          "median_usd": 326.45
+        },
+        "twitter_handle": null,
+        "websites": [
+          "https://nbr-fund.site"
+        ],
+        "coingecko_coin_id": null,
+        "warnings": [
+          "FDV is below pool reserve \u2014 supply/price data for this mint is inconsistent",
+          "3 different mints share symbol NBR in this scan \u2014 check the mint, not the name"
+        ]
+      }
+    },
+    {
+      "symbol": "XPAY",
+      "token": "F7Gk2MmYS7StQn5EwQURcJCAA5t51TsEPKDPoRkkApAy",
+      "pool": "4mHUCtuuwLTDn6yD8rMBo3ZdHitVcSz2kB2CSDgFmJUz",
+      "pool_name": "XPAY / SOL",
+      "dex": "pumpswap",
+      "created_at": "2026-12-13T11:53:34Z",
+      "score": 57.4,
+      "verdict": "WATCH",
+      "hard_rejects": [],
+      "components": {
+        "authority_safety": {
+          "points": 15.0,
+          "max": 15,
+          "reason": "mint authority revoked; freeze authority revoked"
+        },
+        "holder_concentration": {
+          "points": 18.9,
+          "max": 25,
+          "reason": "top10 44.7%, top1 9.7%, developer 0.2%, 3576 holders"
+        },
+        "liquidity_depth": {
+          "points": 8.4,
+          "max": 15,
+          "reason": "reserve $47,121, FDV $241,548"
+        },
+        "organic_activity": {
+          "points": 5.7,
+          "max": 25,
+          "reason": "24h volume/reserve 113.7x; 56 unique wallets / 300 recent trades (ratio 0.19), top wallet 17% of trades"
+        },
+        "market_balance": {
+          "points": 9.4,
+          "max": 10,
+          "reason": "buys 54740 / sells 51025 (sell share 48%), buyers 3624 / sellers 1141, 24h price change 83%"
+        },
+        "trust_footprint": {
+          "points": 5.0,
+          "max": 10,
+          "reason": "GT score 29/100; public social/website present"
+        },
+        "symbol_collision": {
+          "points": -5,
+          "max": 0,
+          "reason": "same symbol as another mint in this scan (-5)"
+        }
+      },
+      "facts": {
+        "reserve_usd": 47121.38,
+        "volume_h24_usd": 5358893.37,
+        "fdv_usd": 241547.63,
+        "price_usd": 2.415476288e-06,
+        "age_hours": 13.5,
+        "buys_h24": 54740,
+        "sells_h24": 51025,
+        "buyers_h24": 3624,
+        "sellers_h24": 1141,
+        "price_change_h1_pct": 3.97,
+        "price_change_h24_pct": 82.67,
+        "top1_holder_pct": 9.7168,
+        "top10_holder_pct": 44.6501,
+        "developer_holding_pct": 0.16,
+        "holder_count": 3576,
+        "gt_score": 28.8,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "wash": {
+          "trades": 300,
+          "unique_wallets": 56,
+          "unique_ratio": 0.187,
+          "top_wallet_share": 0.173,
+          "anomalous": 0,
+          "median_usd": 48.94
+        },
+        "twitter_handle": "xpayllc",
+        "websites": [],
+        "coingecko_coin_id": null,
+        "warnings": [
+          "2 different mints share symbol XPAY in this scan \u2014 check the mint, not the name"
+        ]
+      }
+    },
+    {
+      "symbol": "CURSE",
+      "token": "7PbTfXMab691xoWk7tB1ZVJ6rKajNYjhgM2uuspMM4UU",
+      "pool": "2qLNiSpJ8TU9BLHbkBB4vDxCjEXy77mewHs8zir7S4n1",
+      "pool_name": "CURSE / SOL",
+      "dex": "pumpswap",
+      "created_at": "2026-12-13T23:11:44Z",
+      "score": 49.2,
+      "verdict": "REJECT",
+      "hard_rejects": [
+        "single wallet holds 87.1% of supply",
+        "top 10 wallets hold 93.4% of supply"
+      ],
+      "components": {
+        "authority_safety": {
+          "points": 15.0,
+          "max": 15,
+          "reason": "mint authority revoked; freeze authority revoked"
+        },
+        "holder_concentration": {
+          "points": 0.0,
+          "max": 25,
+          "reason": "top10 93.4%, top1 87.1%, developer 0.0%, 1991 holders"
+        },
+        "liquidity_depth": {
+          "points": 11.3,
+          "max": 15,
+          "reason": "reserve $179,524, FDV $103,891"
+        },
+        "organic_activity": {
+          "points": 5.0,
+          "max": 25,
+          "reason": "24h volume/reserve 49.7x; no recent-trade sample returned"
+        },
+        "market_balance": {
+          "points": 9.5,
+          "max": 10,
+          "reason": "buys 14247 / sells 10375 (sell share 42%), buyers 1976 / sellers 24, 24h price change 63%"
+        },
+        "trust_footprint": {
+          "points": 8.4,
+          "max": 10,
+          "reason": "GT score 78/100; public social/website present"
+        }
+      },
+      "facts": {
+        "reserve_usd": 179523.51,
+        "volume_h24_usd": 8918415.24,
+        "fdv_usd": 103890.91,
+        "price_usd": 0.0001038909141,
+        "age_hours": 2.2,
+        "buys_h24": 14247,
+        "sells_h24": 10375,
+        "buyers_h24": 1976,
+        "sellers_h24": 24,
+        "price_change_h1_pct": 19.63,
+        "price_change_h24_pct": 62.96,
+        "top1_holder_pct": 87.1286,
+        "top10_holder_pct": 93.3685,
+        "developer_holding_pct": 0.0,
+        "holder_count": 1991,
+        "gt_score": 77.7,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "wash": {
+          "trades": 0,
+          "unique_wallets": 0,
+          "unique_ratio": 0.0,
+          "top_wallet_share": 0.0,
+          "anomalous": 0,
+          "median_usd": 0.0
+        },
+        "twitter_handle": "CursexSol",
+        "websites": [],
+        "coingecko_coin_id": null,
+        "warnings": [
+          "FDV is below pool reserve \u2014 supply/price data for this mint is inconsistent"
+        ]
+      }
+    },
+    {
+      "symbol": "R.I.P LEE",
+      "token": "CdmVDVnvALLA4Wyf3k1T4Wc4GRb6rrLPJ1NtH2R7qrTh",
+      "pool": "CkZfoip3V7kLyuDvwu9rWZkDzwcCsHnEEVRFKhGPAyYV",
+      "pool_name": "R.I.P LEE / SOL",
+      "dex": "pumpswap",
+      "created_at": "2026-12-14T00:43:55Z",
+      "score": 46.5,
+      "verdict": "REJECT",
+      "hard_rejects": [
+        "single wallet holds 83.6% of supply",
+        "top 10 wallets hold 96.5% of supply"
+      ],
+      "components": {
+        "authority_safety": {
+          "points": 15.0,
+          "max": 15,
+          "reason": "mint authority revoked; freeze authority revoked"
+        },
+        "holder_concentration": {
+          "points": 0.0,
+          "max": 25,
+          "reason": "top10 96.5%, top1 83.6%, developer 0.0%, 1960 holders"
+        },
+        "liquidity_depth": {
+          "points": 10.1,
+          "max": 15,
+          "reason": "reserve $104,019, FDV $61,845"
+        },
+        "organic_activity": {
+          "points": 5.0,
+          "max": 25,
+          "reason": "24h volume/reserve 41.7x; no recent-trade sample returned"
+        },
+        "market_balance": {
+          "points": 8.0,
+          "max": 10,
+          "reason": "buys 6293 / sells 3281 (sell share 34%), buyers 2003 / sellers 13, 24h price change 56%"
+        },
+        "trust_footprint": {
+          "points": 8.3,
+          "max": 10,
+          "reason": "GT score 76/100; public social/website present"
+        }
+      },
+      "facts": {
+        "reserve_usd": 104019.2,
+        "volume_h24_usd": 4333929.36,
+        "fdv_usd": 61845.07,
+        "price_usd": 6.184507448e-05,
+        "age_hours": 0.66,
+        "buys_h24": 6293,
+        "sells_h24": 3281,
+        "buyers_h24": 2003,
+        "sellers_h24": 13,
+        "price_change_h1_pct": 55.76,
+        "price_change_h24_pct": 55.76,
+        "top1_holder_pct": 83.5615,
+        "top10_holder_pct": 96.5157,
+        "developer_holding_pct": 0.0,
+        "holder_count": 1960,
+        "gt_score": 76.4,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "wash": {
+          "trades": 0,
+          "unique_wallets": 0,
+          "unique_ratio": 0.0,
+          "top_wallet_share": 0.0,
+          "anomalous": 0,
+          "median_usd": 0.0
+        },
+        "twitter_handle": "80s_channel/status/2132110870566080707",
+        "websites": [],
+        "coingecko_coin_id": null,
+        "warnings": [
+          "FDV is below pool reserve \u2014 supply/price data for this mint is inconsistent"
+        ]
+      }
+    },
+    {
+      "symbol": "BROK",
+      "token": "JyvquZzw2nEVUMiSHTkbL4Gc1KcdGqXMgH3WVENWJxm",
+      "pool": "AT4a36AVXwCs8jbbfnVHrjFPhSVBPvjMyQVqjriYS2mp",
+      "pool_name": "BROK / SOL",
+      "dex": "pumpswap",
+      "created_at": "2026-12-14T00:45:23Z",
+      "score": 45.2,
+      "verdict": "REJECT",
+      "hard_rejects": [
+        "single wallet holds 86.7% of supply",
+        "top 10 wallets hold 98.2% of supply"
+      ],
+      "components": {
+        "authority_safety": {
+          "points": 15.0,
+          "max": 15,
+          "reason": "mint authority revoked; freeze authority revoked"
+        },
+        "holder_concentration": {
+          "points": 0.0,
+          "max": 25,
+          "reason": "top10 98.2%, top1 86.7%, developer 0.0%, 1550 holders"
+        },
+        "liquidity_depth": {
+          "points": 9.8,
+          "max": 15,
+          "reason": "reserve $91,688, FDV $53,094"
+        },
+        "organic_activity": {
+          "points": 5.0,
+          "max": 25,
+          "reason": "24h volume/reserve 38.4x; no recent-trade sample returned"
+        },
+        "market_balance": {
+          "points": 8.9,
+          "max": 10,
+          "reason": "buys 7022 / sells 4447 (sell share 39%), buyers 2007 / sellers 22, 24h price change 58%"
+        },
+        "trust_footprint": {
+          "points": 6.5,
+          "max": 10,
+          "reason": "GT score 50/100; public social/website present"
+        }
+      },
+      "facts": {
+        "reserve_usd": 91688.48,
+        "volume_h24_usd": 3522746.89,
+        "fdv_usd": 53093.99,
+        "price_usd": 5.309399195e-05,
+        "age_hours": 0.64,
+        "buys_h24": 7022,
+        "sells_h24": 4447,
+        "buyers_h24": 2007,
+        "sellers_h24": 22,
+        "price_change_h1_pct": 58.12,
+        "price_change_h24_pct": 58.12,
+        "top1_holder_pct": 86.6999,
+        "top10_holder_pct": 98.212,
+        "developer_holding_pct": 0.0,
+        "holder_count": 1550,
+        "gt_score": 50.5,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "wash": {
+          "trades": 0,
+          "unique_wallets": 0,
+          "unique_ratio": 0.0,
+          "top_wallet_share": 0.0,
+          "anomalous": 0,
+          "median_usd": 0.0
+        },
+        "twitter_handle": "tetsuoai/status/2131659108952703337",
+        "websites": [
+          "https://pump.fun"
+        ],
+        "coingecko_coin_id": null,
+        "warnings": [
+          "FDV is below pool reserve \u2014 supply/price data for this mint is inconsistent"
+        ]
+      }
+    },
+    {
+      "symbol": "NBR",
+      "token": "S6ov52Gb7hDaHhQbjMKbt59kfHqJDDRyPc8AJxAWDa9",
+      "pool": "E5evykZ2Uw798gBHrQFek6g24ou14xwGk8gpD7RQw77c",
+      "pool_name": "NBR / SOL",
+      "dex": "pumpswap",
+      "created_at": "2026-12-13T04:54:50Z",
+      "score": 41.7,
+      "verdict": "REJECT",
+      "hard_rejects": [
+        "top 10 wallets hold 100.0% of supply"
+      ],
+      "components": {
+        "authority_safety": {
+          "points": 15.0,
+          "max": 15,
+          "reason": "mint authority revoked; freeze authority revoked"
+        },
+        "holder_concentration": {
+          "points": 0.0,
+          "max": 25,
+          "reason": "top10 100.0%, top1 50.0%, developer 0.0%, 7 holders"
+        },
+        "liquidity_depth": {
+          "points": 10.0,
+          "max": 15,
+          "reason": "reserve $101,218, FDV $2,286"
+        },
+        "organic_activity": {
+          "points": 5.0,
+          "max": 25,
+          "reason": "24h volume/reserve 39.7x; no recent-trade sample returned"
+        },
+        "market_balance": {
+          "points": 9.0,
+          "max": 10,
+          "reason": "buys 7735 / sells 5033 (sell share 39%), buyers 2010 / sellers 25, 24h price change 44%"
+        },
+        "trust_footprint": {
+          "points": 7.7,
+          "max": 10,
+          "reason": "GT score 67/100; public social/website present"
+        },
+        "symbol_collision": {
+          "points": -5,
+          "max": 0,
+          "reason": "same symbol as another mint in this scan (-5)"
+        }
+      },
+      "facts": {
+        "reserve_usd": 101218.29,
+        "volume_h24_usd": 4023314.86,
+        "fdv_usd": 2286.49,
+        "price_usd": 5.897251587e-05,
+        "age_hours": 20.48,
+        "buys_h24": 7735,
+        "sells_h24": 5033,
+        "buyers_h24": 2010,
+        "sellers_h24": 25,
+        "price_change_h1_pct": 0.0,
+        "price_change_h24_pct": 44.38,
+        "top1_holder_pct": 49.9995,
+        "top10_holder_pct": 99.9996,
+        "developer_holding_pct": 0.0,
+        "holder_count": 7,
+        "gt_score": 67.0,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "wash": {
+          "trades": 0,
+          "unique_wallets": 0,
+          "unique_ratio": 0.0,
+          "top_wallet_share": 0.0,
+          "anomalous": 0,
+          "median_usd": 0.0
+        },
+        "twitter_handle": null,
+        "websites": [
+          "https://nbr-fund.site"
+        ],
+        "coingecko_coin_id": null,
+        "warnings": [
+          "FDV is below pool reserve \u2014 supply/price data for this mint is inconsistent",
+          "3 different mints share symbol NBR in this scan \u2014 check the mint, not the name"
+        ]
+      }
+    },
+    {
+      "symbol": "VYN",
+      "token": "J4LvZj7uHSwvCSf41V6gjza7SWJ76PfiYaw9VpcTov9r",
+      "pool": "58yG5zP6Q7r3acUTcHMn3AHsVRKAQUhCaUdPG2Dg2kcN",
+      "pool_name": "VYN / SOL",
+      "dex": "pumpswap",
+      "created_at": "2026-12-13T20:15:06Z",
+      "score": 39.7,
+      "verdict": "REJECT",
+      "hard_rejects": [
+        "single wallet holds 94.5% of supply",
+        "developer wallet holds 94.5% of supply",
+        "top 10 wallets hold 97.6% of supply"
+      ],
+      "components": {
+        "authority_safety": {
+          "points": 15.0,
+          "max": 15,
+          "reason": "mint authority revoked; freeze authority revoked"
+        },
+        "holder_concentration": {
+          "points": 0.0,
+          "max": 25,
+          "reason": "top10 97.6%, top1 94.5%, developer 94.5%, 25 holders"
+        },
+        "liquidity_depth": {
+          "points": 11.3,
+          "max": 15,
+          "reason": "reserve $183,878, FDV $7,200,954"
+        },
+        "organic_activity": {
+          "points": 2.0,
+          "max": 25,
+          "reason": "24h volume/reserve 50.0x; no recent-trade sample returned"
+        },
+        "market_balance": {
+          "points": 6.4,
+          "max": 10,
+          "reason": "buys 15160 / sells 10928 (sell share 42%), buyers 1981 / sellers 31, 24h price change 11492%"
+        },
+        "trust_footprint": {
+          "points": 5.0,
+          "max": 10,
+          "reason": "GT score 28/100; public social/website present"
+        }
+      },
+      "facts": {
+        "reserve_usd": 183878.45,
+        "volume_h24_usd": 9199517.05,
+        "fdv_usd": 7200953.96,
+        "price_usd": 0.007200953957,
+        "age_hours": 5.14,
+        "buys_h24": 15160,
+        "sells_h24": 10928,
+        "buyers_h24": 1981,
+        "sellers_h24": 31,
+        "price_change_h1_pct": 0.0,
+        "price_change_h24_pct": 11491.64,
+        "top1_holder_pct": 94.4831,
+        "top10_holder_pct": 97.6438,
+        "developer_holding_pct": 94.48,
+        "holder_count": 25,
+        "gt_score": 28.3,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "wash": {
+          "trades": 0,
+          "unique_wallets": 0,
+          "unique_ratio": 0.0,
+          "top_wallet_share": 0.0,
+          "anomalous": 0,
+          "median_usd": 0.0
+        },
+        "twitter_handle": "Vy_network",
+        "websites": [],
+        "coingecko_coin_id": null
+      }
+    },
+    {
+      "symbol": "Stellar",
+      "token": "8LFDt4QqGCeXJ85uGbatkhrbQYAHZXao9vtGRjZpyXLM",
+      "pool": "EXWom7T6j3jM7vU8CFRA7Bxjdxi2woKmoSNscYxx2NgB",
+      "pool_name": "Stellar / USDC",
+      "dex": "raydium-clmm",
+      "created_at": "2026-12-13T04:51:59Z",
+      "score": 36.7,
+      "verdict": "REJECT",
+      "hard_rejects": [
+        "single wallet holds 99.9% of supply",
+        "top 10 wallets hold 100.0% of supply"
+      ],
+      "components": {
+        "authority_safety": {
+          "points": 10.0,
+          "max": 15,
+          "reason": "mint authority unknown (-3); freeze authority unknown (-2)"
+        },
+        "holder_concentration": {
+          "points": 0.0,
+          "max": 25,
+          "reason": "top10 100.0%, top1 99.9%, developer -1.0%, 152 holders"
+        },
+        "liquidity_depth": {
+          "points": 6.0,
+          "max": 15,
+          "reason": "reserve $1,865,273,869, FDV $1,861,266,282; reserve ~= FDV (CLMM accounting) \u2014 depth capped"
+        },
+        "organic_activity": {
+          "points": 8.0,
+          "max": 25,
+          "reason": "24h volume/reserve 0.0x; no recent-trade sample returned"
+        },
+        "market_balance": {
+          "points": 4.7,
+          "max": 10,
+          "reason": "buys 188 / sells 35 (sell share 16%), buyers 4 / sellers 6, 24h price change 0%"
+        },
+        "trust_footprint": {
+          "points": 8.1,
+          "max": 10,
+          "reason": "GT score 72/100; public social/website present"
+        }
+      },
+      "facts": {
+        "reserve_usd": 1865273869.39,
+        "volume_h24_usd": 2861005.56,
+        "fdv_usd": 1861266282.0,
+        "price_usd": 0.1240844188,
+        "age_hours": 20.53,
+        "buys_h24": 188,
+        "sells_h24": 35,
+        "buyers_h24": 4,
+        "sellers_h24": 6,
+        "price_change_h1_pct": -0.02,
+        "price_change_h24_pct": 0.02,
+        "top1_holder_pct": 99.9285,
+        "top10_holder_pct": 100.0,
+        "developer_holding_pct": -1,
+        "holder_count": 152,
+        "gt_score": 72.5,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "is_honeypot": "unknown",
+        "wash": {
+          "trades": 0,
+          "unique_wallets": 0,
+          "unique_ratio": 0.0,
+          "top_wallet_share": 0.0,
+          "anomalous": 0,
+          "median_usd": 0.0
+        },
+        "twitter_handle": "StellarOrg",
+        "websites": [
+          "https://www.stellar.org"
+        ],
+        "coingecko_coin_id": null,
+        "warnings": [
+          "reserve is ~equal to FDV; concentrated-liquidity accounting overstates exit depth",
+          "FDV is below pool reserve \u2014 supply/price data for this mint is inconsistent"
+        ]
+      }
+    },
+    {
+      "symbol": "UOF",
+      "token": "CQM38KwBJiBsPDmCeH2xEQrCUvDR9trSWNNakvLEH9S4",
+      "pool": "JAkGDY7fCPpgjaaJ1AJCzPibToT8H6CdUWJRPM49FPYB",
+      "pool_name": "UOF / SOL",
+      "dex": "pumpswap",
+      "created_at": "2026-12-13T02:22:38Z",
+      "score": 35.9,
+      "verdict": "REJECT",
+      "hard_rejects": [
+        "single wallet holds 97.9% of supply",
+        "developer wallet holds 97.9% of supply",
+        "top 10 wallets hold 99.1% of supply"
+      ],
+      "components": {
+        "authority_safety": {
+          "points": 15.0,
+          "max": 15,
+          "reason": "mint authority revoked; freeze authority revoked"
+        },
+        "holder_concentration": {
+          "points": 0.0,
+          "max": 25,
+          "reason": "top10 99.1%, top1 97.9%, developer 97.9%, 23 holders"
+        },
+        "liquidity_depth": {
+          "points": 10.3,
+          "max": 15,
+          "reason": "reserve $112,373, FDV $85,921"
+        },
+        "organic_activity": {
+          "points": 5.0,
+          "max": 25,
+          "reason": "24h volume/reserve 29.5x; no recent-trade sample returned"
+        },
+        "market_balance": {
+          "points": 8.7,
+          "max": 10,
+          "reason": "buys 4114 / sells 2521 (sell share 38%), buyers 1313 / sellers 18, 24h price change 157%"
+        },
+        "trust_footprint": {
+          "points": 1.9,
+          "max": 10,
+          "reason": "GT score 28/100; no social/website in token info"
+        },
+        "symbol_collision": {
+          "points": -5,
+          "max": 0,
+          "reason": "same symbol as another mint in this scan (-5)"
+        }
+      },
+      "facts": {
+        "reserve_usd": 112373.21,
+        "volume_h24_usd": 3318206.67,
+        "fdv_usd": 85920.6,
+        "price_usd": 8.592059659e-05,
+        "age_hours": 23.02,
+        "buys_h24": 4114,
+        "sells_h24": 2521,
+        "buyers_h24": 1313,
+        "sellers_h24": 18,
+        "price_change_h1_pct": 0.0,
+        "price_change_h24_pct": 157.28,
+        "top1_holder_pct": 97.881,
+        "top10_holder_pct": 99.1046,
+        "developer_holding_pct": 97.88,
+        "holder_count": 23,
+        "gt_score": 27.7,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "wash": {
+          "trades": 0,
+          "unique_wallets": 0,
+          "unique_ratio": 0.0,
+          "top_wallet_share": 0.0,
+          "anomalous": 0,
+          "median_usd": 0.0
+        },
+        "twitter_handle": null,
+        "websites": [],
+        "coingecko_coin_id": null,
+        "warnings": [
+          "FDV is below pool reserve \u2014 supply/price data for this mint is inconsistent",
+          "2 different mints share symbol UOF in this scan \u2014 check the mint, not the name"
+        ]
+      }
+    },
+    {
+      "symbol": "NBR",
+      "token": "GT4DBVswLM6HsmjrUqTq6CkMJyVN2SNPjdDU1VgXyNBR",
+      "pool": "HQ1s21zMyzTq5bVr7xoDBZhtbDoXfQPcJ7Gv8Dsfk3SS",
+      "pool_name": "NBR / USDC",
+      "dex": "raydium-clmm",
+      "created_at": "2026-12-13T06:06:01Z",
+      "score": 33.1,
+      "verdict": "REJECT",
+      "hard_rejects": [
+        "single wallet holds 99.9% of supply",
+        "top 10 wallets hold 100.0% of supply"
+      ],
+      "components": {
+        "authority_safety": {
+          "points": 10.0,
+          "max": 15,
+          "reason": "mint authority unknown (-3); freeze authority unknown (-2)"
+        },
+        "holder_concentration": {
+          "points": 0.0,
+          "max": 25,
+          "reason": "top10 100.0%, top1 99.9%, developer -1.0%, 5 holders"
+        },
+        "liquidity_depth": {
+          "points": 6.0,
+          "max": 15,
+          "reason": "reserve $236,168,334, FDV $235,973,859; reserve ~= FDV (CLMM accounting) \u2014 depth capped"
+        },
+        "organic_activity": {
+          "points": 8.0,
+          "max": 25,
+          "reason": "24h volume/reserve 0.0x; no recent-trade sample returned"
+        },
+        "market_balance": {
+          "points": 9.6,
+          "max": 10,
+          "reason": "buys 35 / sells 31 (sell share 47%), buyers 5 / sellers 7, 24h price change -0%"
+        },
+        "trust_footprint": {
+          "points": 4.5,
+          "max": 10,
+          "reason": "GT score 64/100; no social/website in token info"
+        },
+        "symbol_collision": {
+          "points": -5,
+          "max": 0,
+          "reason": "same symbol as another mint in this scan (-5)"
+        }
+      },
+      "facts": {
+        "reserve_usd": 236168334.05,
+        "volume_h24_usd": 3011016.43,
+        "fdv_usd": 235973858.6,
+        "price_usd": 0.02359738586,
+        "age_hours": 19.3,
+        "buys_h24": 35,
+        "sells_h24": 31,
+        "buyers_h24": 5,
+        "sellers_h24": 7,
+        "price_change_h1_pct": -0.02,
+        "price_change_h24_pct": -0.34,
+        "top1_holder_pct": 99.8959,
+        "top10_holder_pct": 100.0,
+        "developer_holding_pct": -1,
+        "holder_count": 5,
+        "gt_score": 63.6,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "is_honeypot": "unknown",
+        "wash": {
+          "trades": 0,
+          "unique_wallets": 0,
+          "unique_ratio": 0.0,
+          "top_wallet_share": 0.0,
+          "anomalous": 0,
+          "median_usd": 0.0
+        },
+        "twitter_handle": null,
+        "websites": [],
+        "coingecko_coin_id": null,
+        "warnings": [
+          "reserve is ~equal to FDV; concentrated-liquidity accounting overstates exit depth",
+          "FDV is below pool reserve \u2014 supply/price data for this mint is inconsistent",
+          "3 different mints share symbol NBR in this scan \u2014 check the mint, not the name"
+        ]
+      }
+    },
+    {
+      "symbol": "UOF",
+      "token": "HfswWjJcjKgzvkhGJTLjT93QttLAVnPh1frAum1uTnof",
+      "pool": "BDiuEdvauhqMvSYeizjAvVpQx6yMgeW5YXBU1iMtqyn1",
+      "pool_name": "UOF / USDC",
+      "dex": "raydium-clmm",
+      "created_at": "2026-12-13T05:06:07Z",
+      "score": 32.9,
+      "verdict": "REJECT",
+      "hard_rejects": [
+        "single wallet holds 99.9% of supply",
+        "top 10 wallets hold 100.0% of supply"
+      ],
+      "components": {
+        "authority_safety": {
+          "points": 10.0,
+          "max": 15,
+          "reason": "mint authority unknown (-3); freeze authority unknown (-2)"
+        },
+        "holder_concentration": {
+          "points": 0.0,
+          "max": 25,
+          "reason": "top10 100.0%, top1 99.9%, developer -1.0%, 5 holders"
+        },
+        "liquidity_depth": {
+          "points": 6.0,
+          "max": 15,
+          "reason": "reserve $48,495,131, FDV $48,560,611; reserve ~= FDV (CLMM accounting) \u2014 depth capped"
+        },
+        "organic_activity": {
+          "points": 8.0,
+          "max": 25,
+          "reason": "24h volume/reserve 0.1x; no recent-trade sample returned"
+        },
+        "market_balance": {
+          "points": 9.5,
+          "max": 10,
+          "reason": "buys 37 / sells 34 (sell share 48%), buyers 4 / sellers 6, 24h price change 0%"
+        },
+        "trust_footprint": {
+          "points": 4.5,
+          "max": 10,
+          "reason": "GT score 64/100; no social/website in token info"
+        },
+        "symbol_collision": {
+          "points": -5,
+          "max": 0,
+          "reason": "same symbol as another mint in this scan (-5)"
+        }
+      },
+      "facts": {
+        "reserve_usd": 48495130.93,
+        "volume_h24_usd": 6049095.97,
+        "fdv_usd": 48560610.58,
+        "price_usd": 0.004856061058,
+        "age_hours": 20.29,
+        "buys_h24": 37,
+        "sells_h24": 34,
+        "buyers_h24": 4,
+        "sellers_h24": 6,
+        "price_change_h1_pct": -0.02,
+        "price_change_h24_pct": 0.14,
+        "top1_holder_pct": 99.8805,
+        "top10_holder_pct": 100.0,
+        "developer_holding_pct": -1,
+        "holder_count": 5,
+        "gt_score": 63.6,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "is_honeypot": "unknown",
+        "wash": {
+          "trades": 0,
+          "unique_wallets": 0,
+          "unique_ratio": 0.0,
+          "top_wallet_share": 0.0,
+          "anomalous": 0,
+          "median_usd": 0.0
+        },
+        "twitter_handle": null,
+        "websites": [],
+        "coingecko_coin_id": null,
+        "warnings": [
+          "reserve is ~equal to FDV; concentrated-liquidity accounting overstates exit depth",
+          "2 different mints share symbol UOF in this scan \u2014 check the mint, not the name"
+        ]
+      }
+    },
+    {
+      "symbol": "UGR",
+      "token": "6VWFSyAPdsD2hMEiUQoQbmiR95r5QFakk3Fo6W4ojLh",
+      "pool": "9h3uCzZgz4n6HKNUWUiZDAr3GjrSrbpp2jqfeT2xagq6",
+      "pool_name": "UGR / SOL",
+      "dex": "pumpswap",
+      "created_at": "2026-12-13T13:05:59Z",
+      "score": 32.3,
+      "verdict": "REJECT",
+      "hard_rejects": [
+        "single wallet holds 95.4% of supply",
+        "developer wallet holds 95.4% of supply",
+        "top 10 wallets hold 98.0% of supply"
+      ],
+      "components": {
+        "authority_safety": {
+          "points": 15.0,
+          "max": 15,
+          "reason": "mint authority revoked; freeze authority revoked"
+        },
+        "holder_concentration": {
+          "points": 0.0,
+          "max": 25,
+          "reason": "top10 98.0%, top1 95.4%, developer 95.4%, 22 holders"
+        },
+        "liquidity_depth": {
+          "points": 5.2,
+          "max": 15,
+          "reason": "reserve $109,734, FDV $500,225,411; FDV/reserve 4559x (-5)"
+        },
+        "organic_activity": {
+          "points": 5.0,
+          "max": 25,
+          "reason": "24h volume/reserve 46.5x; no recent-trade sample returned"
+        },
+        "market_balance": {
+          "points": 5.2,
+          "max": 10,
+          "reason": "buys 8595 / sells 4625 (sell share 35%), buyers 2025 / sellers 19, 24h price change 1357191%"
+        },
+        "trust_footprint": {
+          "points": 1.9,
+          "max": 10,
+          "reason": "GT score 28/100; no social/website in token info"
+        }
+      },
+      "facts": {
+        "reserve_usd": 109733.99,
+        "volume_h24_usd": 5104419.79,
+        "fdv_usd": 500225410.6,
+        "price_usd": 0.5002254106,
+        "age_hours": 12.29,
+        "buys_h24": 8595,
+        "sells_h24": 4625,
+        "buyers_h24": 2025,
+        "sellers_h24": 19,
+        "price_change_h1_pct": 0.0,
+        "price_change_h24_pct": 1357190.68,
+        "top1_holder_pct": 95.359,
+        "top10_holder_pct": 98.042,
+        "developer_holding_pct": 95.36,
+        "holder_count": 22,
+        "gt_score": 27.7,
+        "mint_authority": "no",
+        "freeze_authority": "no",
+        "is_honeypot": "unknown",
+        "wash": {
+          "trades": 0,
+          "unique_wallets": 0,
+          "unique_ratio": 0.0,
+          "top_wallet_share": 0.0,
+          "anomalous": 0,
+          "median_usd": 0.0
+        },
+        "twitter_handle": null,
+        "websites": [],
+        "coingecko_coin_id": null
+      }
+    },
+    {
+      "symbol": "MONERO",
+      "token": "HQ68QokPC1jNqBW8JGoSnkTYQw29NLBFnTSyXFjwtQW5",
+      "pool": "5Vft3zLgyn7MgVRDbDghUP9fQ21HBxQceLy4bdrGmfeJ",
+      "pool_name": "MONERO / SOL",
+      "dex": "raydium-clmm",
+      "created_at": "2026-12-13T20:01:24Z",
+      "score": 32.1,
+      "verdict": "REJECT",
+      "hard_rejects": [
+        "single wallet holds 99.5% of supply",
+        "top 10 wallets hold 100.0% of supply"
+      ],
+      "components": {
+        "authority_safety": {
+          "points": 10.0,
+          "max": 15,
+          "reason": "mint authority unknown (-3); freeze authority unknown (-2)"
+        },
+        "holder_concentration": {
+          "points": 0.0,
+          "max": 25,
+          "reason": "top10 100.0%, top1 99.5%, developer -1.0%, 41 holders"
+        },
+        "liquidity_depth": {
+          "points": 6.0,
+          "max": 15,
+          "reason": "reserve $1,685,819,865, FDV $1,687,257,344; reserve ~= FDV (CLMM accounting) \u2014 depth capped"
+        },
+        "organic_activity": {
+          "points": 8.0,
+          "max": 25,
+          "reason": "24h volume/reserve 0.0x; no recent-trade sample returned"
+        },
+        "market_balance": {
+          "points": 3.7,
+          "max": 10,
+          "reason": "buys 253 / sells 29 (sell share 10%), buyers 116 / sellers 8, 24h price change -0%"
+        },
+        "trust_footprint": {
+          "points": 4.5,
+          "max": 10,
+          "reason": "GT score 64/100; no social/website in token info"
+        }
+      },
+      "facts": {
+        "reserve_usd": 1685819864.55,
+        "volume_h24_usd": 2965923.6,
+        "fdv_usd": 1687257344.33,
+        "price_usd": 259.5649948575,
+        "age_hours": 5.37,
+        "buys_h24": 253,
+        "sells_h24": 29,
+        "buyers_h24": 116,
+        "sellers_h24": 8,
+        "price_change_h1_pct": 0.01,
+        "price_change_h24_pct": -0.45,
+        "top1_holder_pct": 99.531,
+        "top10_holder_pct": 100.0,
+        "developer_holding_pct": -1,
+        "holder_count": 41,
+        "gt_score": 63.6,
+        "mint_authority": null,
+        "freeze_authority": null,
+        "is_honeypot": "unknown",
+        "wash": {
+          "trades": 0,
+          "unique_wallets": 0,
+          "unique_ratio": 0.0,
+          "top_wallet_share": 0.0,
+          "anomalous": 0,
+          "median_usd": 0.0
+        },
+        "twitter_handle": null,
+        "websites": [],
+        "coingecko_coin_id": null,
+        "warnings": [
+          "reserve is ~equal to FDV; concentrated-liquidity accounting overstates exit depth"
+        ]
+      }
+    }
+  ]
+}

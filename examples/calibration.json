@@ -1,0 +1,36 @@
+{
+  "calls_total": 76,
+  "calls_evaluated": 76,
+  "by_band": {
+    "WATCH 60-79": {
+      "n": 7,
+      "survived": 7,
+      "median_change_pct": -0.0,
+      "survival_rate": 1.0
+    },
+    "WATCH 40-59": {
+      "n": 10,
+      "survived": 10,
+      "median_change_pct": -0.1,
+      "survival_rate": 1.0
+    },
+    "REJECT 40-59": {
+      "n": 21,
+      "survived": 21,
+      "median_change_pct": 0.6,
+      "survival_rate": 1.0
+    },
+    "REJECT 20-39": {
+      "n": 35,
+      "survived": 30,
+      "median_change_pct": 0.0,
+      "survival_rate": 0.86
+    },
+    "PASS 60-79": {
+      "n": 3,
+      "survived": 3,
+      "median_change_pct": -0.0,
+      "survival_rate": 1.0
+    }
+  }
+}
